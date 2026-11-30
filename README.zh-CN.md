@@ -1,5 +1,7 @@
 # 大模型 API 故障与可用率
 
+> **已迁移。** 本项目已并入 [AI 年鉴](https://github.com/LynShen-Team/ai-almanac)（`status/` 目录），网站 https://lynshen-team.github.io/ai-almanac/status/zh/ 。本仓库已归档，不再更新。
+
 把各家大模型 API（OpenAI、Anthropic、Google Gemini、xAI、Mistral、DeepSeek、阿里云、火山引擎、Kimi、MiniMax 等）
 官方状态页上的事故汇总成一份开放数据。
 

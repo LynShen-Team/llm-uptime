@@ -1,5 +1,7 @@
 # LLM API Uptime
 
+> **Moved.** This project is now part of [AI Almanac](https://github.com/LynShen-Team/ai-almanac) (`status/`), site https://lynshen-team.github.io/ai-almanac/status/ . This repository is archived and no longer updated.
+
 Incidents and uptime of LLM APIs (OpenAI, Anthropic, Google Gemini, xAI, Mistral, DeepSeek, Alibaba Cloud,
 Volcengine, Kimi, MiniMax and more), collected from each provider's official status page into one open dataset.
 
